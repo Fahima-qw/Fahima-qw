@@ -20,7 +20,7 @@ Currently exploring the world of **Full-Stack Development, Machine Learning, and
 
 **Languages**
 
-`Python` `JavaScript C` `SQL`
+`Python` `JavaScript` ` C` `SQL`
 
 **Frontend**
 
@@ -28,7 +28,7 @@ Currently exploring the world of **Full-Stack Development, Machine Learning, and
 
 **Backend**
 
-`Node.js` `Express.js REST APIs`
+`Node.js` `Express.js` ` REST APIs`
 
 **Database & Machine Learning**
 
