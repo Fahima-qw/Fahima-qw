@@ -32,7 +32,7 @@ Currently exploring the world of **Full-Stack Development, Machine Learning, and
 
 **Database & Machine Learning**
 
-`MongoDB` `MyS`QL
+`MongoDB` `MySQL`
 
 ### Things I've been building
 
@@ -64,6 +64,7 @@ I'm still learning, still experimenting, and definitely still making mistakes. B
 
 - [LinkedIn](https://www.linkedin.com/in/fahima-mohammad-518876353)
 - [GitHub](https://github.com/Fahima-qw)
+- [Email](fahimafirdhoz@gmail.com)
 
 ---
 
