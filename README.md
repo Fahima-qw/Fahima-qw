@@ -4,7 +4,7 @@
 
 I'm a Computer Science student who genuinely enjoys figuring out how things work and then trying to build something with them.
 
-I like taking an idea that exists only in my head and turning it into something I can actually run, interact with, break, fix, and improve. Sometimes it's a web application, sometimes an automation workflow, and sometimes an experiment with machine learning. Not everything works on the first attempt, but that's probably my favourite part of building things — understanding what went wrong and finding a better way to do it.
+I like taking an idea that exists only in my head and turning it into something I can actually run, interact with, break, fix, and improve. Sometimes it's a web application, sometimes an automation workflow, and sometimes an experiment with machine learning. Not everything works on the first attempt, but that's probably my favourite part of building things, understanding what went wrong and finding a better way to do it.
 
 Currently exploring the world of **Full-Stack Development, Machine Learning, and Software Engineering**, while strengthening my fundamentals in programming and problem-solving.
 
@@ -52,11 +52,6 @@ A backend project focused on managing campus lost-and-found reports, exploring h
 
 A peer-to-peer skill exchange platform designed around the idea that students can learn from each other by sharing the skills they already have.
 
-### Beyond the Code
-
-I'm someone who enjoys learning across different areas of technology. I like exploring ideas, attending tech events, participating in hackathons, experimenting with new tools and occasionally going down a completely unexpected technical rabbit hole.
-
-I don't believe I need to know everything before I start building. I'd rather start with what I know, figure out what I don't, and keep improving along the way.
 
 I'm still learning, still experimenting, and definitely still making mistakes. But there's always something new I want to build.
 
